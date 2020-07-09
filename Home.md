@@ -1,0 +1,1 @@
+**Welcome to the Telemonitor wiki!.** Here you can find some more information about this project and other stuff.
