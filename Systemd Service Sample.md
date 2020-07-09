@@ -74,7 +74,7 @@ poetry run telem
 	Environment=PYTHONUNBUFFERED=1
 
 	Restart=always
-    RestartSec=20s
+	RestartSec=20s
 
 [Install]
 WantedBy=multi-user.target
